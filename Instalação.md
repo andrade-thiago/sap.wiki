@@ -25,7 +25,7 @@ Em seguida, rodar o comando:
 
 Realizar o download do repositório e extrair o conteúdo.
 
-Navegar até a pasta abrir a janela do Powershell (Shift + botão direito do mouse) e executar o comando `npm install` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Navegar até a pasta e abrar a janela do PowerShell (Shift + botão direito do mouse), depois execute o comando `npm install` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
 Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 1. Qual endereço de IP do banco de dados PostgreSQL?

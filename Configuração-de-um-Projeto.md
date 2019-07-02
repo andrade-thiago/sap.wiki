@@ -5,6 +5,7 @@ O primeiro passo é a criação da estrutura do projeto seguindo os seguintes pa
 [[/images/figura7.png|Figura7]]
 
 2. Para cada tipo de produto que será gerado no projeto deve ser criada uma _linha_producao_.
+[[/images/figura8.png|Figura8]]
 
 3. Criação dos produtos associados com a linha de produção na camada _produto_.
 4. Associar fases de forma ordenada a linha de produção criado utilizando a camada _fase_.
