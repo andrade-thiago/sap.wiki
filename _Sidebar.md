@@ -1,5 +1,5 @@
 ### [[1 - Instalação|Instalação]]
-### [[ 1.1 - Instalação do NodeJS (https://github.com/andrade-thiago/sap/wiki/Instalação#instalação-do-nodejs)]]
+### [[ 1.1 - Instalação do NodeJS https://github.com/andrade-thiago/sap/wiki/Instalação#instalação-do-nodejs]]
 
 [[Descrição do sistema|Descrição do sistema]]
 
