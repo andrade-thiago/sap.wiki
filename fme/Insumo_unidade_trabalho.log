@@ -1,0 +1,117 @@
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|FME 2019.0.1.0 (20190506 - Build 19253 - WIN64)
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|FME_HOME is 'C:\Program Files\FME\'
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|FME Desktop ESRI Edition (floating)
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|Permanent License.
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|Machine host name is: DESKTOP-RGCP0N4
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|START - ProcessID: 10340, peak process memory usage: 33664 kB, current process memory usage: 33664 kB
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|FME Configuration: Command line arguments are `C:\Program Files\FME\fme.exe' `C:/Users/tyago andrade/Desktop/PID/sap.wiki/fme\wb-xlate-1561911465546_9336' `LOG_STANDARDOUT' `YES' `LogCountServerName' `{dd6dd0d2-5684-40b5-a187-a58bba845d77}'
+2019-06-30 13:17:47|   0.0|  0.0|INFORM|FME Configuration: Connection Storage: 'C:\Users\tyago andrade\AppData\Roaming\Safe Software\FME\'
+2019-06-30 13:17:47|   0.1|  0.1|INFORM|Shared folders for formats are : C:\Program Files\FME\datasources;C:\Users\tyago andrade\Documents\FME\Formats
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for transformers are : C:\Users\tyago andrade\AppData\Roaming\Safe Software\FME\Packages\19253-win64\transformers;C:\Program Files\FME\transformers
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for coordinate systems are : C:\Users\tyago andrade\Documents\FME\CoordinateSystems
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for coordinate system exceptions are : C:\Users\tyago andrade\Documents\FME\CoordinateSystemExceptions
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for coordinate system grid overrides are : C:\Users\tyago andrade\Documents\FME\CoordinateSystemGridOverrides
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for CS-MAP transformation exceptions are : C:\Users\tyago andrade\Documents\FME\CsmapTransformationExceptions
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Shared folders for transformer categories are : C:\Users\tyago andrade\Documents\FME\TransformerCategories
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Reader Keyword is `MULTI_READER'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Writer Keyword is `MULTI_WRITER'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Writer Group Definition Keyword is `MULTI_WRITER_DEF'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Reader type is `MULTI_READER'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Writer type is `MULTI_WRITER'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: No destination coordinate system set
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Current working folder is `C:\Users\tyago andrade\Desktop\PID\sap.wiki\fme'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Temporary folder is `C:\Users\TYAGOA~1\AppData\Local\Temp', set from environment variable `TEMP'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: FME_HOME is `C:\Program Files\FME\'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: FME_BASE is 'no'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: FME_MF_DIR is 'C:\Users\tyago andrade\Desktop\PID\sap.wiki\fme/'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: FME_MF_NAME is 'Insumo_unidade_trabalho.fmw'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: FME_PRODUCT_NAME is 'FME(R) 2019.0.1.0'
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|System Status: 149.35 GB of disk space available in the FME temporary folder (C:\Users\TYAGOA~1\AppData\Local\Temp)
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|System Status: 128.00 TB of virtual memory available
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Operating System: Microsoft Windows 10 64-bit  (Build 18362)
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Platform: WIN64
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Locale: pt_BR
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|Code Page: 1252  (ANSI - Latino I)
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Process limit is 7.90 GB of physical memory
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Start freeing memory when process usage exceeds 23.69 GB of virtual memory
+2019-06-30 13:17:47|   0.1|  0.0|INFORM|FME Configuration: Stop freeing memory when process usage is below 17.77 GB of virtual memory
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Creating writer for format: 
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Creating reader for format: 
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|MULTI_READER(MULTI_READER): Will fail with first member reader failure
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Using Multi Reader with keyword `MULTI_READER' to read multiple datasets
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Using MultiWriter with keyword `MULTI_WRITER' to output data (ID_ATTRIBUTE is `multi_writer_id')
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Writer output will be ordered by value of multi_writer_id
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Loaded module 'LogCount_func' from file 'C:\Program Files\FME\plugins/LogCount_func.dll'
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|FME API version of module 'LogCount_func' matches current internal version (3.8 20181030)
+2019-06-30 13:17:47|   0.2|  0.0|INFORM|Emptying factory pipeline
+2019-06-30 13:17:47|   0.2|  0.0|STATS |Router and Unexpected Input Remover (RoutingFactory): Tested 0 input feature(s), wrote 0 output feature(s): 0 matched merge filters, 0 were routed to output, 0 could not be routed.
+2019-06-30 13:17:47|   0.2|  0.0|STATS |Unexpected Input Remover Nuker (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:47|   0.2|  0.0|STATS |macrocontrole.insumo (POSTGIS_1) Splitter (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:47|   0.2|  0.0|STATS |macrocontrole.unidade_trabalho (POSTGIS_1) Splitter (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:47|   0.4|  0.3|STATS |Restoring 1 feature(s) from FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_StringReplacer -1 9 fo 0 OUTPUT  0  040f027723ed629d2f5dfd240eb2716b1b5fa1a5.ffs'
+2019-06-30 13:17:47|   0.4|  0.0|STATS |Restoring 48 feature(s) from FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_AttributeSplitter -1 11 fo 0 OUTPUT  0  fba0b94f14bfec62d9077380eee3fd6bd1475fd3.ffs'
+2019-06-30 13:17:48|   0.4|  0.0|INFORM|AttributeSplitter_OUTPUT_-1_14_Player (RecorderFactory): Played back 48 feature(s) from file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_AttributeSplitter -1 11 fo 0 OUTPUT  0  fba0b94f14bfec62d9077380eee3fd6bd1475fd3.ffs'
+2019-06-30 13:17:48|   0.4|  0.0|INFORM|StringReplacer_OUTPUT_-1_15_Player (RecorderFactory): Played back 1 feature(s) from file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_StringReplacer -1 9 fo 0 OUTPUT  0  040f027723ed629d2f5dfd240eb2716b1b5fa1a5.ffs'
+2019-06-30 13:17:48|   0.4|  0.0|STATS |Storing feature(s) to FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 0 MERGED  0  39025ed3fc4d4d925a30b9241278c63a0b803317.ffsupdating'
+2019-06-30 13:17:48|   0.6|  0.2|INFORM|Creating writer for format: PostgreSQL
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Trying to find a DYNAMIC plugin for writer named `POSTGRES'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Loaded module 'POSTGRES' from file 'C:\Program Files\FME\plugins/POSTGIS.dll'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|FME API version of module 'POSTGRES' matches current internal version (3.8 20181030)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|FME Configuration: No destination coordinate system set
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|FME API version of module 'POSTGRES' matches current internal version (3.8 20181030)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Writer `POSTGRES_1' of type `POSTGRES' using group definition keyword `POSTGRES_1_DEF'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|FME API version of module 'POSTGRES' matches current internal version (3.8 20181030)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Opening POSTGRES writer for dataset 'sap'...
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|PostGIS client encoding: 'UTF8'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|PostgreSQL 11.3, compiled by Visual C++ build 1914, 64-bit
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Testing for the existence of table 'macrocontrole.insumo_unidade_trabalho'...
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Using existing table 'macrocontrole.insumo_unidade_trabalho'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|POSTGRES Writer: Creating 'streaming Bulk Copy' feature type processor for feature type 'macrocontrole.insumo_unidade_trabalho'
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Storing feature(s) to FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 2 USED_SUPPLIER  0  f99be48054353cde8e6c490814a5b60a1ea50c2f.ffsupdating'
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger (ReferenceFactory): Total Results: 48 Complete Feature(s), 0 Incomplete Feature(s), 1 Referenced Feature(s), 0 Unreferenced Feature(s), 0 Referencer Feature(s) (NO REFERENCES), 0 Referencee Feature(s) (NO Referencee fields defined), and 0 Duplicate Referencee Feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Stored 48 feature(s) to FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 0 MERGED  0  39025ed3fc4d4d925a30b9241278c63a0b803317.ffsupdating'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Saving spatial index into file 'C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 0 MERGED  0  39025ed3fc4d4d925a30b9241278c63a0b803317.fsi'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Finished saving spatial index into file 'C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 0 MERGED  0  39025ed3fc4d4d925a30b9241278c63a0b803317.fsi'
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Stored 1 feature(s) to FME feature store file `C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 2 USED_SUPPLIER  0  f99be48054353cde8e6c490814a5b60a1ea50c2f.ffsupdating'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Saving spatial index into file 'C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 2 USED_SUPPLIER  0  f99be48054353cde8e6c490814a5b60a1ea50c2f.fsi'
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Finished saving spatial index into file 'C:\Users\TYAGOA~1\AppData\Local\Temp\wb-cache-Insumo_unidade_trabalho-oRxSQW\Main_FeatureMerger -1 13 fo 2 USED_SUPPLIER  0  f99be48054353cde8e6c490814a5b60a1ea50c2f.fsi'
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger_MERGED Feature Counter -1 16 (TeeFactory): Cloned 48 input feature(s) into 48 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger_UNMERGED_REQUESTOR Feature Counter -1 2147680269 (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger_USED_SUPPLIER Feature Counter -1 2147745805 (TeeFactory): Cloned 1 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger_UNUSED_SUPPLIER Feature Counter -1 2147811341 (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |FeatureMerger_<REJECTED> Feature Counter -1 2147876877 (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Destination Feature Type Routing Correlator (RoutingFactory): Tested 48 input feature(s), wrote 48 output feature(s): 0 matched merge filters, 48 were routed to output, 0 could not be routed.
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Final Output Nuker (TeeFactory): Cloned 0 input feature(s) into 0 output feature(s)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Successfully closed POSTGRES database writer
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Feature output statistics for `POSTGRES' writer using keyword `POSTGRES_1':
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |                               Features Written
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |macrocontrole.insumo_unidade_trabalho                                       48
+2019-06-30 13:17:48|   0.7|  0.0|STATS |==============================================================================
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Total Features Written                                                      48
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |                            Features Read Summary
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |==============================================================================
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Total Features Read                                                          0
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |                           Features Written Summary
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|STATS |macrocontrole.insumo_unidade_trabalho                                       48
+2019-06-30 13:17:48|   0.7|  0.0|STATS |==============================================================================
+2019-06-30 13:17:48|   0.7|  0.0|STATS |Total Features Written                                                      48
+2019-06-30 13:17:48|   0.7|  0.0|STATS |=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~                                                                             ~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~    Feature caches have been recorded at every stage of the translation.     ~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~                      To inspect the recorded features,                      ~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~              click the feature cache icons next to the ports.               ~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~                                                                             ~-
+2019-06-30 13:17:48|   0.7|  0.0|WARN  |-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|Translation was SUCCESSFUL with 7 warning(s) (48 feature(s) output)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|FME Session Duration: 0.9 seconds. (CPU: 0.5s user, 0.1s system)
+2019-06-30 13:17:48|   0.7|  0.0|INFORM|END - ProcessID: 10340, peak process memory usage: 82084 kB, current process memory usage: 82084 kB
