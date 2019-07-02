@@ -1,5 +1,5 @@
 ### [[1 - Instalação|Instalação]]
-### [[ 1.1 - (https://github.com/1cgeo/sap/wiki/Instalação#instalação-do-nodejs)]]
+### [[ 1.1 - (https://github.com/1cgeo/sap/wiki/Instalação#instalação-do-nodejs.md)]]
 
 [[Descrição do sistema|Descrição do sistema]]
 
