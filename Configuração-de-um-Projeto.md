@@ -36,7 +36,7 @@ Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguinte
 4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada atividade.
 [[/images/atividade.png|atividade]]
 
-O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
+O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização da Configuração via FME|Automatização da Configuração via FME]].
 
 # Associação de Insumos
 
@@ -50,7 +50,7 @@ Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos
 3. Associar os insumos as unidades de trabalho utilizando a camada _insumo_unidade_trabalho_.
 [[/images/insumo_unidade_trabalho.png|insumo_unidade_trabalho]]
 
-Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
+Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatização da Configuração via FME|Automatização da Configuração via FME]].
 
 # Criação dos Usuários
 
