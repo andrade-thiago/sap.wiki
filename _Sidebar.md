@@ -35,7 +35,7 @@
 [5.2 - Acompanhamento](https://github.com/andrade-thiago/sap/wiki/Personaliza%C3%A7%C3%A3o-do-Projeto-QGIS#acompanhamento-visual)  
 [5.3 - Outras Camadas de Acompanhamento](https://github.com/andrade-thiago/sap/wiki/Personaliza%C3%A7%C3%A3o-do-Projeto-QGIS#outras-camadas-de-acompanhamento)
 
-### [[6 - Automatização da Configuração via FME|Automatização da configuração via FME]]
+### [[6 - Automatização da Configuração via FME|Automatização da Configuração via FME]]
 [6.1 - Criação de Unidades de Trabalho](https://github.com/andrade-thiago/sap/wiki/Automatiza%C3%A7%C3%A3o-da-configura%C3%A7%C3%A3o#cria%C3%A7%C3%A3o-de-unidades-de-trabalho)  
 [6.2 - Criação de Execução Etapa](https://github.com/andrade-thiago/sap/wiki/Automatiza%C3%A7%C3%A3o-da-configura%C3%A7%C3%A3o#cria%C3%A7%C3%A3o-de-execu%C3%A7%C3%A3o-etapa)  
 [6.3 - Criação de Insumos](https://github.com/andrade-thiago/sap/wiki/Automatiza%C3%A7%C3%A3o-da-configura%C3%A7%C3%A3o#cria%C3%A7%C3%A3o-de-insumos)  
