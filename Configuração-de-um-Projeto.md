@@ -42,8 +42,13 @@ O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização
 
 Insumos podem ser associados a unidades de trabalho seguindo os seguintes passos:
 1. Criar os grupos de insumo que podem existir utilizando a camada _grupo_insumo_.
+[[/images/grupo_insumo.png|grupo_insumo]]
+
 2. Criar os insumos utilizando a camada _insumo_ (deve ser associado _grupo_insumo_ e _tipo_insumo_).
+[[/images/camada_insumo.png|camada_insumo]]
+
 3. Associar os insumos as unidades de trabalho utilizando a camada _insumo_unidade_trabalho_.
+[[/images/insumo_unidade_trabalho.png|insumo_unidade_trabalho]]
 
 Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
 
