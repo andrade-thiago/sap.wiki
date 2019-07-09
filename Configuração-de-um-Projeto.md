@@ -25,9 +25,16 @@ O primeiro passo é a criação da estrutura do projeto seguindo os seguintes pa
 
 Devem ser criadas as unidades de trabalho e suas atividades seguindo os seguintes passos:
 1. Definir banco de dados de produção na camada _banco_dados_.
+[[/images/banco_dados.png|banco_dados]]
+
 2. Definir os lotes de produção na camada _lote_.
+[[/images/lote.png|lote]]
+
 3. Criação das unidades de trabalho na cada _unidade_trabalho_.
+[[/images/unidade_trabalho.png|unidade_trabalho]]
+
 4. Para cada unidade de trabalho devem ser definidas quais etapas serão executadas utilizando a camada atividade.
+[[/images/atividade.png|atividade]]
 
 O passo 3 e 4 podem ser feitos em lote conforme é descrito em [[Automatização da configuração|Automatização da configuração]].
 
