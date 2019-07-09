@@ -1,27 +1,21 @@
-### [[1 - Instalação|Instalação]]
+### Sistema de Apoio a Produção (SAP) v1.1.1
 
-### [[2 - Descrição do Sistema|Descrição do sistema]]
+Serviço em Node.js para Gerenciamento da Produção Cartográfica.
 
-### [[3 - Configuração de um Projeto|Configuração de um Projeto]]
+As vantagens são:
+* Distribuição automática de atividades aos operadores
+* Configuração de camadas, estilos, menus, regras, rotinas que o operador irá receber no QGIS de acordo com a peculiaridade da etapa de produção
+* Distribuição de insumos para a atividade
+* Possibilidade de configuração de uma fila de atividades conforme as necessidades do projeto e as habilitações do operador
+* Centralização das informações de produção, como data de ínicio, fim e quem realizou uma atividade
+* Acompanhamento gráfico da produção
+* Monitoramento da produção por feição, apontamentos ou canvas (microcontrole da produção)
+* Possibilidade de trabalho em banco de dados geoespaciais contínuo, apresentando somente o subconjunto necessário dos dados para o operadora
+* Geração de metadados compatíveis com a ET-PCDG
+* Possibilidade de realizar avaliações horizontais e verticais (questionários) durante a produção
+* Simulação da produção
+* Integração com [DSGDocs](https://github.com/1cgeo/dsgdocs)
+* Integração com [FME Manager](https://github.com/1cgeo/fme_manager)
+* Integração com [DSGTools](https://github.com/dsgoficial/DsgTools)
 
-### [[4 - Uso do plugin Ferramentas de Produção|Uso do plugin Ferramentas de Produção]]
-
-### [[5 - Personalização do Projeto QGIS|Personalização do Projeto QGIS]]
-
-### [[6 - Automatização da Configuração via FME|Automatização da configuração via FME]]
-
-### [[7 - Integração com FME Manager|Integração FME Manager]]
-
-### [[8 - Documentação da API|Documentação da API HTTP]]
-
-### [[9 - Integração com DSGTools|Integração DSGTools]]
-
-### [[10 - Monitoramento da Produção|Monitoramento Produção]]
-
-### [[11 - Geração de metadados|Geração Metadados]]
-
-### [[12 - Criação de Questionários|Criação Questionários]]
-
-### [[13 - Integração com DSGDocs|Integração DSGDocs]]
-
-### [[14 - Simulação da Produção|Simulação Produção]]
+Para acesso ao cliente QGIS verifique [Ferramentas de Produção](https://github.com/1cgeo/Ferramentas_Producao)
