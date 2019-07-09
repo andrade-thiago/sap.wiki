@@ -2,16 +2,24 @@
 
 O primeiro passo é a criação da estrutura do projeto seguindo os seguintes passos:
 1. Adicionar um novo projeto na camada _projeto_.
-[[/images/figura7.png|Figura7]]
+[[/images/projeto.png|projeto]]
 
 2. Para cada tipo de produto que será gerado no projeto deve ser criada uma _linha_producao_.
-[[/images/figura8.png|Figura8]]
+[[/images/linha_producao.png|linha_producao]]
 
 3. Criação dos produtos associados com a linha de produção na camada _produto_.
+[[/images/produto.png|produto]]
+
 4. Associar fases de forma ordenada a linha de produção criado utilizando a camada _fase_.
+[[/images/fase.png|fase]]
 5. Adicionar subfases a cada fase associada a linha de produção utilizando a camada _subfase_. Subfases devem ser ordenadas dentro de uma fase.
+[[/images/subfase.png|subfase]]
+
 6. Associar etapas as subfases criadas utilizando a camada _etapa_. Etapas devem ser ordenadas dentro de uma subfase.
+[[/images/etapa.png|etapa]]
+
 7. Definir restrições entre as etapas criadas. As restrições devem ser entre etapas de uma mesma subfase. Atentar para cadastrar etapas que ocorrem primeiro em _etapa id anterior_.
+[[/images/restricao_etapa.png|restricao_etapa]]
 
 # Criação das Unidades de Trabalho
 
