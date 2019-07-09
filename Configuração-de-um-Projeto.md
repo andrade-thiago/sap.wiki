@@ -56,14 +56,20 @@ Os passos 2 e 3 podem ser feitos em lote conforme é descrito em [[Automatizaç�
 
 Os usuários que irão participar da produção podem ser cadastrados seguindo os seguintes passos:
 1. Criar o usuário na camada _usuario_. É necessário que os usuários tenham login já criado no banco de dados PostgreSQL que será feita a aquisição da geoinformação.
+[[/images/usuario.png|usuario]]
 2. Associar um perfil do sistema ao usuário caso necessário utilizando a camada _usuario_perfil_sistema_. **(opcional)**
 
 # Definição da Sequência de Execução
 
 A fila de execução pode ser definida utilizando os seguintes passos:
 1. Criação de um perfil de produção na camada _perfil_producao_.
+[[/images/perfil_producao.png|perfil_producao]]
+
 2. Associar as etapas de forma ordenada que farão parte do perfil de produção criado na camada _perfil_producao_etapa. 
+[[/images/perfil_producao.png|perfil_producao]]
+
 3. Associar um perfil de produção a um usuário utilizando a camada _perfil_producao_operador_.
+[[/images/perfil_operador.png|perfil_operador]]
 
 Utilizar as camadas _fila_prioritaria_grupo_ e _fila_prioritaria_ para distribuição em casos especiais.
 
