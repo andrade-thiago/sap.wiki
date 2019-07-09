@@ -25,7 +25,9 @@ Em seguida, rodar o comando:
 
 Realizar o download do repositório e extrair o conteúdo.
 
-Navegar até a pasta e abrar a janela do PowerShell (Shift + botão direito do mouse), depois execute o comando `npm install` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Navegar até a pasta e abrar a janela do CMD (Shift + botão direito do mouse), depois execute o comando `npm install` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
+
+Para configurar o proxy, execute o seguinte comando `npm config set http-proxy http://login_do_proxy:senha_do_proxy@endereço_proxy:porta_do_proxy`
 
 Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 1. Qual endereço de IP do banco de dados PostgreSQL?
@@ -36,7 +38,7 @@ Executar o comando `npm run config` para configurar o serviço. Uma série de pe
 6. Em qual porta será executado o serviço do SAP?
 7. Deseja criar o banco de dados do SAP? (responder sim em caso de primeira instalação)
 
-Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
+Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco e o usuário selecionar que deseja criar um banco, também retornará um erro.
 
 Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em background utilizar o comando `npm run production`, que executará o serviço com o nome _sap_ utilizando [PM2](http://pm2.keymetrics.io/).
 
