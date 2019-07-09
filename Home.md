@@ -8,7 +8,7 @@
 
 ### [[5 - Personalização do Projeto QGIS|Personalização do Projeto QGIS]]
 
-### [[6 - Automatização da Configuração via FME|Automatização da configuração]]
+### [[6 - Automatização da Configuração via FME|Automatização da configuração via FME]]
 
 ### [[7 - Integração com FME Manager|Integração FME Manager]]
 
