@@ -1,4 +1,4 @@
-# Automatização da Configuração via FME
+# Automatização da Configuração
 
 Esta seção dá exemplos de como utilizar o software FME Workbench 2018 ([SAFE Software](https://www.safe.com/)) para automatização partes da configuração do SAP.
 

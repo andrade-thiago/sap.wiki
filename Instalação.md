@@ -27,7 +27,7 @@ Realizar o download do repositório e extrair o conteúdo.
 
 Navegar até a pasta e abrar a janela do CMD (Shift + botão direito do mouse), depois execute o comando `npm install` para instalar as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
-Para configurar o proxy, execute o seguinte comando `npm config set http-proxy http://login_do_proxy:senha_do_proxy@endereço_proxy:porta_do_proxy`
+Para configurar o proxy, execute o seguinte comando `npm config set http-proxy http://login_do_proxy:senha_do_proxy@endereço_do_proxy:porta_do_proxy`
 
 Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 1. Qual endereço de IP do banco de dados PostgreSQL?
